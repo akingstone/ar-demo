@@ -20,6 +20,8 @@ Adresse nach dem Veröffentlichen: https://akingstone.github.io/ar-demo/
 | `markers/` | Musterdateien der Marker (`pattern-05.patt` …) |
 | `tools/make_patterns.py` | Erzeugt die Musterdateien neu |
 | `.nojekyll` | Sagt GitHub Pages, dass die Dateien unverändert ausgeliefert werden |
+| `baukasten/` | 3D-Baukasten für Stunde 3: Formen im Quelltext beschreiben und sofort sehen, ohne Kamera |
+| `material/` | Druckvorlagen für Stunde 3: Aufgabenkarten, Spickzettel, Lösungen (im Browser öffnen, A4 drucken) |
 
 ## Lokal testen
 
@@ -53,3 +55,14 @@ die fünf Datenfelder tragen die ID als Binärzahl (schwarz = 0, weiß = 1). Der
 
 Neue ID ergänzen: in `tools/make_patterns.py` und `js/config.js` eintragen, in `js/models.js` ein Objekt anlegen,
 dann `python3 tools/make_patterns.py` ausführen.
+
+## 3D-Baukasten (Stunde 3)
+
+Adresse nach dem Veröffentlichen: https://akingstone.github.io/ar-demo/baukasten/
+
+- Links steht der Quelltext, rechts die Szene mit dem Marker (1 × 1) und den Achsen x (rot), y (grün), z (blau).
+- „Ausführen“ oder Strg + Enter zeichnet neu. In der Szene ziehen dreht die Ansicht, Mausrad oder zwei Finger zoomen.
+- „Beispiel“ lädt Startwürfel, die vier Grundformen, Rakete, Baum oder die Fehlersuche für die Sicherung.
+- Direkt aufrufen: `baukasten/?beispiel=rakete` (auch `start`, `formen`, `baum`, `fehler`).
+- „Speichern“ lädt den Quelltext als Datei herunter, „Öffnen“ lädt ihn wieder. Zusätzlich merkt sich der Browser den letzten Stand.
+- Der Baukasten braucht keine Kamera und läuft auch per Doppelklick auf `baukasten/index.html`.
